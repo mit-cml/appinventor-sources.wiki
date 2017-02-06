@@ -4,9 +4,11 @@ WIP: working on ideas for GSoC 2017
 
 #Introduction
 
-Please apply for GSoC 2016 through Google’s Site [GSoC 16 Website](https://summerofcode.withgoogle.com/get-started/).
+```
+Please apply for GSoC 2017 through Google’s Site [GSoC 17 Website](https://summerofcode.withgoogle.com/get-started/). All applications have to go through Google.
+```
 
-We have been applied for GSoC 16 and if we are accepted, we will accept applications within the timeframe allocated by Google (please consult the [GSoC 16 website](https://summerofcode.withgoogle.com/get-started/) for details).
+We have applied for GSoC 17 and if we are accepted, we will review student applications within the timeframe allocated by Google (please consult the [GSoC 17 website](https://summerofcode.withgoogle.com/get-started/) for details).
 
 This is the list of projects we are proposing for the summer; you can choose one or more projects from the list, or come up with your own project. Also note that these projects could be worked on outside GSoC if you would like to volunteer during the summer.
 
@@ -117,7 +119,7 @@ A number of improvements for the Designer view. This part of the system is built
 
 ### Improvements in ListView
 
-* Brief explanation: Adding different layouts for list views is one of the most asked for improvement from users.
+* Brief explanation: Adding different layouts for list views is one of the most asked for improvement from users. Exploring how to use a recycler view within App Inventor can also be attempted.
 
 * Expected results: New options in the `ListView` component to make its layout more flexible (for instance adding icons, text, pictures, and so forth).
 
@@ -125,7 +127,7 @@ A number of improvements for the Designer view. This part of the system is built
 
 * Difficulty and estimated time: Easy; no more than a couple of weeks including testing.
 
-* Mentor: Potentially [Aubrey Colter](https://github.com/ajcolter) .
+* Mentor: Potentially [Jose Dominguez](https://github.com/josmas).
 
 ### Menu options
 
@@ -154,29 +156,6 @@ A number of improvements for the Designer view. This part of the system is built
 ## Prototypes and Proofs of concept
 This is a list of more research oriented projects. They might not be merged into the main repository straight away, but prototyping projects are very important in Open Source.
 
-### Google cardboard SDK
-
-* Brief explanation: Research into the [cardboard SDK](https://developers.google.com/cardboard/) for virtual reality and see how it could be integrated into App Inventor.
-
-* Expected results: A report on the work done and some kind of working prototype that allows to create an app that uses the cardboard SDK. Note the research intensive nature of this project. You will probably work for a fair bit of the summer directly with the Android SDK before integrating that work into App Inventor.
-
-* Knowledge Prerequisite: Java and familiarity with the [Android SDK](http://developer.android.com/index.html).
-
-* Difficulty and estimated time: Medium; this would be a half a summer project.
-
-* Mentor: Potentially [Jose Dominguez](https://github.com/josmas) and/or [Hal Abelson](https://github.com/halatmit).
-
-### Wearables SDK
-
-* Brief explanation: Research into the [Android Wear](https://developer.android.com/wear/index.html) and see how it could be integrated into App Inventor.
-
-* Expected results: A report on the work done and some kind of working prototype that allows to create an app that uses the wearables SDK. Note the research intensive nature of this project. You will probably work for a fair bit of the summer directly with the Android SDK before integrating that work into App Inventor.
-
-* Knowledge Prerequisite: Java and familiarity with the [Android SDK](http://developer.android.com/index.html).
-
-* Difficulty and estimated time: Medium; this would be a half a summer project.
-
-* Mentor: Potentially [Jose Dominguez](https://github.com/josmas) and/or [Aubrey Colter](https://github.com/ajcolter).
 
 ### Internet of things
 
@@ -216,9 +195,21 @@ A big challenge for an intrepid developer (or a team, even!). If you want to dis
 
 * Mentor: Potentially [Jose Dominguez](https://github.com/josmas) and/or [Jeff Schiller](https://github.com/jisqyv).
 
+### Background-powered components
+
+* Brief explanation: Research into different ways of integrating long lived or scheduled operations into App Inventor. Note this is related to the previous idea, but approached from a different angle.
+
+* Expected results: A report on the work done and some kind of working prototype that allows to create an app that uses a scheduled task. Note the research intensive nature of this project. You will probably work for a fair bit of the summer directly with the Android SDK before integrating that work into App Inventor.
+
+* Knowledge Prerequisite: Java and familiarity with the [Android SDK](http://developer.android.com/index.html).
+
+* Difficulty and estimated time: Hard; this would be a full summer project.
+
+* Mentor: Potentially [Jose Dominguez](https://github.com/josmas).
+
 ### CDK (Component Developer Kit) Enhancements
 
-* Brief explanation: Last Summer’s GsOC added the Component
+* Brief explanation: Work has been done during the last few GSoC sessions in developing a Component
   Developer’s Kit to App Inventor. This facility provides for loading
   externally developed components into App Inventor. However this work
   is currently limited in scope. In particular only components that
@@ -239,8 +230,7 @@ A big challenge for an intrepid developer (or a team, even!). If you want to dis
 
 * Difficulty and estimated time: Hard; this would be a whole summer project.
 
-* Mentor: Potentially [Jose Dominguez](https://github.com/josmas)
-  and/or [Hal Abelson](https://github.com/halatmit),  [Andrew
+* Mentor: Potentially [Hal Abelson](https://github.com/halatmit),  [Andrew
   McKinney](https://github.com/afmckinney) and/or [Jeff Schiller](https://github.com/jisqyv)
 
 
@@ -264,7 +254,7 @@ A big challenge for an intrepid developer (or a team, even!). If you want to dis
 * Difficulty and estimated time: Moderate; The exact amount of work
   will depend on the complexity of the proposed extension.
 
-* Mentor: Potentially [Jeff Schiller](https://github.com/jisqyv).
+* Mentor: Potentially [Jeff Schiller](https://github.com/jisqyv) and [Jose Dominguez](https://github.com/josmas).
 
 
 
