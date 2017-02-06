@@ -135,6 +135,18 @@ A number of improvements for the Designer view. This part of the system is built
 
 * Mentor: Potentially [Jose Dominguez](https://github.com/josmas) and/or [Hal Abelson](https://github.com/halatmit).
 
+### Visualisation component
+
+* Brief explanation: A component that can easily visualise and plot data such as time-series coming in from the accelerometer and gyroscope (or other data sources such as plain files).
+
+* Expected results: This should be a new component that offers an easy way to create data plots. Integration with a library such as [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) may be the way to go.
+
+* Knowledge Prerequisite: Java and familiarity with the [Android SDK](http://developer.android.com/index.html).
+
+* Difficulty and estimated time: medium; half summer project.
+
+* Mentor: Potentially [Jose Dominguez](https://github.com/josmas).
+
 ### Add components programmatically
 
 * Brief explanation: Currently components as `Sprites` have to be manually added to a `Canvas` to be able to use them. In situations like games, it would be a lot more useful if *Sprites* could be instantiated and created when needed. In Scratch this functionality is called [cloning](http://wiki.scratch.mit.edu/wiki/Cloning) and it would be a great starting point to see how cloning works to design a similar feature in App Inventor.
