@@ -8,3 +8,6 @@ You can find links to the documentation in the main [Open Source App Inventor si
 You can find instruction on how to get involved also in [the main site](http://appinventor.mit.edu/appinventor-sources/).
 Getting started is very easy: just fork this repo and start coding!
 If you need help, want to help others, or simply want to brainstorm ideas or discuss potential solutions, please join us in the [open source group](https://groups.google.com/group/app-inventor-open-source-dev).
+
+
+See this page in [Portuguese (BR)](https://github.com/mit-cml/appinventor-sources/wiki/Home-PT_BR).
