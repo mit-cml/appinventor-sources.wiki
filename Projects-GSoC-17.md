@@ -1,7 +1,3 @@
-```
-WIP: working on ideas for GSoC 2017
-```
-
 #Introduction
 
 ```
