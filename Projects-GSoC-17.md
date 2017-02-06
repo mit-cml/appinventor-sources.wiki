@@ -1,8 +1,6 @@
 #Introduction
 
-```
 Please apply for GSoC 2017 through Google’s Site [GSoC 17 Website](https://summerofcode.withgoogle.com/get-started/). All applications have to go through Google.
-```
 
 We have applied for GSoC 17 and if we are accepted, we will review student applications within the timeframe allocated by Google (please consult the [GSoC 17 website](https://summerofcode.withgoogle.com/get-started/) for details).
 
