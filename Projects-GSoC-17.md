@@ -2,7 +2,12 @@
 
 Please apply for GSoC 2017 through Google’s Site [GSoC 17 Website](https://summerofcode.withgoogle.com/get-started/). All applications have to go through Google.
 
-We have applied for GSoC 17 and if we are accepted, we will review student applications within the timeframe allocated by Google (please consult the [GSoC 17 website](https://summerofcode.withgoogle.com/get-started/) for details).
+We have been accepted for GSoC 17 and we will be accepting applications within the timeframe allocated by the organization please consult the [GSoC 17 website](https://summerofcode.withgoogle.com/get-started/) for details.
+This is the list of projects we are proposing for the summer; you can choose one or more projects from the list, or come up with your own project. Also note that these projects could be worked on outside GSoC if you would like to volunteer during the summer.
+
+## Information for students
+### How to apply
+Follow [these instructions](https://docs.google.com/document/d/1V3LZbGz7spmRkdDMexDBHoh_hvt7wz0ZzDEHr5s4t0s/pub) to apply. Also note that you will have to go through the normal application in the [GSoC website](https://www.google-melange.com/gsoc/events/google/gsoc2015) and register yourself as a student.
 
 This is the list of projects we are proposing for the summer; you can choose one or more projects from the list, or come up with your own project. Also note that these projects could be worked on outside GSoC if you would like to volunteer during the summer.
 
