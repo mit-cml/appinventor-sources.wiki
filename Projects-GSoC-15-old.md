@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 We have been accepted for GSoC 15 and we will be accepting applications within the timeframe allocated by the organization (please consult the [GSoC 15 website](https://www.google-melange.com/gsoc/events/google/gsoc2015) for details).
 This is the list of projects we are proposing for the summer; you can choose one or more projects from the list, or come up with your own project. Also note that these projects could be worked on outside GSoC if you would like to volunteer during the summer.
 
@@ -25,7 +25,7 @@ This is what you might expect from projects in the list below:
 
 ---
 
-#Projects list
+# Projects list
 This is a list of potential projects; some of them might not be totally defined so some work will be expected around definition and fleshing out the ideas exposed in here.
 
 This list will not include ***smaller fixes or short improvements***. As part of your onboarding you will probably start with one or two of the `bite-sized` issues in our [issues list](https://github.com/mit-cml/appinventor-sources/issues) before choosing a main project for the summer.
