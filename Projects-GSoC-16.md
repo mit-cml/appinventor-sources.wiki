@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 
 Please apply for GsOC 2016 through Google’s Site [GSoC 16 Website](https://summerofcode.withgoogle.com/get-started/).
 
@@ -22,7 +22,7 @@ This is what you might expect from projects in the list below:
 
 ---
 
-#Projects list
+# Projects list
 This is a list of potential projects; some of them might not be totally defined so some work will be expected around definition and fleshing out the ideas exposed in here.
 
 This list will not include ***smaller fixes or short improvements***. As part of your onboarding you will probably start with one or two of the `bite-sized` issues in our [issues list](https://github.com/mit-cml/appinventor-sources/issues) before choosing a main project for the summer.
@@ -240,7 +240,7 @@ A big challenge for an intrepid developer (or a team, even!). If you want to dis
   McKinney](https://github.com/afmckinney) and/or [Jeff Schiller](https://github.com/jisqyv)
 
 
-###Extensions
+### Extensions
 
 * Brief Explanation: As described in the previous project, we now have
   the ability to add external extensions to App Inventor. We would
