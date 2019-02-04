@@ -9,8 +9,6 @@ This is the list of projects we are proposing for the summer; you can choose one
 ### How to apply
 Follow [these instructions](https://docs.google.com/document/d/1TiHYUCMjwTnEKcSUtXEF0WYrYYVVksgkW2F4LVFBZmc/pub) to apply. Also note that you will have to go through the normal application in the [GSoC 19 website](https://summerofcode.withgoogle.com/get-started/) and register yourself as a student.
 
-This is the list of projects we are proposing for the summer; you can choose one or more projects from the list, or come up with your own project. Also note that these projects could be worked on outside GSoC if you would like to volunteer during the summer.
-
 # Potential Projects
 
 This is what you might expect from projects in the list below:
