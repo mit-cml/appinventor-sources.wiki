@@ -2,7 +2,7 @@
 
 Please apply for GSoC 2019 through Google’s Site [GSoC 19 Website](https://summerofcode.withgoogle.com/get-started/). All applications have to go through Google.
 
-We have been accepted for GSoC 19 and we will be accepting applications within the timeframe allocated by the organization. Please consult the [GSoC 19 website](https://summerofcode.withgoogle.com/get-started/) for details.
+We have submitted an application for GSoC 19 and we will be accepting applications within the timeframe allocated by the organization. Please consult the [GSoC 19 website](https://summerofcode.withgoogle.com/get-started/) for details. For bite-sized issues to work on as part of the community introduction phase, please see the [help wanted issue list](https://github.com/mit-cml/appinventor-sources/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22).
 
 This is the list of projects we are proposing for the summer; you can choose one or more projects from the list, or come up with your own project. Also note that these projects could be worked on outside GSoC if you would like to volunteer during the summer.
 
