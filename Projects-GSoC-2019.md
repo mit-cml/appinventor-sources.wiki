@@ -49,18 +49,6 @@ Several projects involve the App Inventor Blocks editor. The main language used 
 * Mentor: Potentially [Jose Dominguez](https://github.com/josmas),
   [Hal Abelson](https://github.com/halatmit), and/or [Jeff Schiller](https://github.com/jisqyv).
 
-### Undo for Blocks editor
-
-* Brief explanation: Implement an `undo` option for the blocks editor. This would be connected to undo in the designer.
-
-* Expected results: A new option potentially in the `Project` menu and also working as a shortcut *(ctrl + z || cmd + z)* that allows to undo the latest actions in the blocks editor. Note this will be connected with undo in the Designer too.
-
-* Knowledge Prerequisite: JavaScript and familiarity with the [Blockly](https://developers.google.com/blockly/) library for the blocks part, and Java and familiarity with [GWT](http://www.gwtproject.org/) for the designer part.
-
-* Difficulty and estimated time: Hard; this would be a whole summer project.
-
-* Mentor: Potentially [Jose Dominguez](https://github.com/josmas) and/or [Hal Abelson](https://github.com/halatmit) or Andrew McKinney (https://github.com/afmckinney).
-
 ## Designer Projects
 A number of improvements for the Designer view. This part of the system is built mainly with Java using [GWT](http://www.gwtproject.org/).
 
