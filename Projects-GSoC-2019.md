@@ -154,7 +154,7 @@ A number of improvements for the Designer view. This part of the system is built
 
 * Difficulty and estimated time: Easy; 3 to 4 weeks including testing.
 
-* Mentor: Potentially [Hal Abelson](https://github.com/halatmit).
+* Mentor: Potentially [Evan Patton](https://github.com/ewpatton) or [Susan Lane](https://github.com/SusanRatiLane)
 
 ### Visualisation component
 
