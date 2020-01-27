@@ -29,3 +29,104 @@ This is what you might expect from projects in the list below:
 ---
 
 # Projects list
+
+## Blocks Editor Projects
+Several projects involve the App Inventor Blocks editor. The main language used in these projects is JavaScript with the Google Closure and Blockly libraries.
+
+### Blocks Debugger
+Mentor: Evan Patton
+
+## Designer Projects
+A number of improvements for the Designer view. This part of the system is built mainly with Java using the Google Web Toolkit.
+
+### Multiple file uploads
+Brief explanation: The current designer only allows uploading one asset at a time. If you need to upload 10 images, you need to do the process 10 times. It would be a much better experience to be able to upload a number of assets in one go.
+
+Expected results: An improvement in the currently existing file chooser that allows multiple uploads for assets.
+
+Difficulty and estimated time: Easy; no more than a couple of weeks including testing.
+
+Knowledge Prerequisite: Java and familiarity with GWT.
+
+### Autopublish AIA for Help/Support
+
+
+### Selenium Testing of App Inventor UI
+
+### Shortcuts for project actions
+Brief explanation: It would be very useful to be able to download the sources or the apk directly from the projects page.
+
+Expected results: A new layout for the My Projects page from which a new set of options for downloading different packages are shown. There's some initial work done on this so it could be expanded during the summer.
+
+Knowledge Prerequisite: Java and familiarity with GWT.
+
+Difficulty and estimated time: Easy; 3 to 4 weeks including testing.
+
+## Component Projects
+
+### Automated Component Testing
+
+Brief explanation: App Inventor has implemented a JUnit framework for automated testing of our Java codebase. However, great strides still need to be made in testing coverage of existing code, including the design of meaningful automated tests.
+
+Expected results: Accurate, meaningful test suites for at least one existing component in App Inventor that demonstrates comprehensive knowledge of the functionality of the component. Preferably, this will be complete for several components, but exact scope will be set as we discover together the effort and time involved.
+
+Knowledge prerequisite: JUnit, Roboelectric Android framework
+
+Difficulty and estimated time: Medium; meaningful work can be complete in 1-2 months. It can easily be extended into an all-summer project.
+
+### Add components programmatically
+Brief explanation: Currently components as Sprites have to be manually added to a Canvas to be able to use them. In situations like games, it would be a lot more useful if Sprites could be instantiated and created when needed. In Scratch this functionality is called cloning and it would be a great starting point to see how cloning works to design a similar feature in App Inventor.
+
+Expected results: An option for components to be instantiated from the blocks; note that this project would need a design proposal and some research and prototyping.
+
+Knowledge Prerequisite: Java and familiarity with GWT and the Android SDK.
+
+Difficulty and estimated time: Medium; this would be a whole summer project.
+
+## Prototypes and Proofs of concept
+This is a list of more research oriented projects. They might not be merged into the main repository straight away, but prototyping projects are very important in Open Source.
+
+### Entity Abstractions
+Brief explanation: To develop a more cohesive approach to data and device management, we would like to provide higher level abstractions in MIT App Inventor representing robots, IoT devices, and data sources, and develop corresponding components that can interact with these entities (see visualization entry above as an example).
+
+Expected results: Design and implement interfaces for one of robotics, IoT microcontrollers, or data sources, and some corresponding blocks for manipulating those items.
+
+Knowledge Prerequisite: Java, design patterns
+
+Difficulty and estimated time: Hard; we anticipate the initial design to go through a few iterations before implementation of a proof of concept. If one project is successful and does not take the whole month, we will use the remainder of the summer to explore similar techniques for the other entity types provided above.
+
+### Visible Component Extensions
+Brief explanation: Work has been done during the last few GSoC sessions in developing a Component Developer’s Kit to App Inventor. This facility provides for loading externally developed components into App Inventor. However this work is currently limited in scope. In particular only components that have no visible UI elements can be added. We would like to extend the CDK capabilities to include extensions with UI elements. Extensions are currently only available in English. We would like an enhancement to that extension writers can provide strings in other languages as well, as is the case with builtin components.
+
+Expected results: The ability to build and add extensions with text in non-English languages as well as access to UI elements.
+
+Knowledge Prerequisite: Java and familiarity with GWT and the Android SDK. Familiarity with systems integration, release management, and systems architecture is a plus.
+
+Difficulty and estimated time: Hard; this would be a whole summer project.
+
+### Built-In Block Extensions
+Add the ability to add built-in blocks 
+Extensions Library
+Brief Explanation: As described in the previous project, we now have the ability to add external extensions to App Inventor. We would like to host a library of potential extensions that people might want to add to their projects. This might include extensions that use Bluetooth Low Energy to interface with the Internet of Things. Remote sensors, Arduino’s or other external devices that someone might want to interact with from their phone or tablet.
+
+Expected results: A working extension that performs a useful task that can be loaded into App Inventor.
+
+Knowledge Prerequisite: Java and familiarity the Android SDK. Knowledge of any devices you might want to interface with.
+
+Difficulty and estimated time: Moderate; The exact amount of work will depend on the complexity of the proposed extension.
+
+## Storage and System Improvements
+
+### Long Operations on the Task Queue
+Synopsis: Use the App Engine Task Queue for long running operations such as uploading a project or downloading multiple (or all) projects.
+
+Brief Explanation:MIT App Inventor runs on the Google App Engine infrastructure. A limitation of App Engine is that operations must complete in under 60 seconds. However we have some operations, such as downloading multiple projects, that can exceed this time limit. However App Engine does provide a background mechanism, the Task Queue, where longer running operations can happen. This project is to re-factor long running operations to make use of the Task Queue.
+Expected Results: MIT App Inventor users will be able to download multiple projects, and or upload large projects without triggering the 60 second time limit.
+Knowledge Prerequisite: Java and the Google Web Toolkit as well as familiarity with Google App Engine.
+Difficulty and estimated time: Medium: 1-2 Months
+
+### Login Server Work
+Add Microsoft OAuth
+Add Apple OAuth
+
+### Proguard
