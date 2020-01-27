@@ -82,6 +82,21 @@ Expected results: An option for components to be instantiated from the blocks; n
 Knowledge Prerequisite: Java and familiarity with GWT and the Android SDK.
 
 Difficulty and estimated time: Medium; this would be a whole summer project.
+## Storage and System Improvements
+
+### Long Operations on the Task Queue
+Synopsis: Use the App Engine Task Queue for long running operations such as uploading a project or downloading multiple (or all) projects.
+
+Brief Explanation:MIT App Inventor runs on the Google App Engine infrastructure. A limitation of App Engine is that operations must complete in under 60 seconds. However we have some operations, such as downloading multiple projects, that can exceed this time limit. However App Engine does provide a background mechanism, the Task Queue, where longer running operations can happen. This project is to re-factor long running operations to make use of the Task Queue.
+Expected Results: MIT App Inventor users will be able to download multiple projects, and or upload large projects without triggering the 60 second time limit.
+Knowledge Prerequisite: Java and the Google Web Toolkit as well as familiarity with Google App Engine.
+Difficulty and estimated time: Medium: 1-2 Months
+
+### Login Server Work
+Add Microsoft OAuth
+Add Apple OAuth
+
+### Proguard
 
 ## Prototypes and Proofs of concept
 This is a list of more research oriented projects. They might not be merged into the main repository straight away, but prototyping projects are very important in Open Source.
@@ -115,18 +130,3 @@ Knowledge Prerequisite: Java and familiarity the Android SDK. Knowledge of any d
 
 Difficulty and estimated time: Moderate; The exact amount of work will depend on the complexity of the proposed extension.
 
-## Storage and System Improvements
-
-### Long Operations on the Task Queue
-Synopsis: Use the App Engine Task Queue for long running operations such as uploading a project or downloading multiple (or all) projects.
-
-Brief Explanation:MIT App Inventor runs on the Google App Engine infrastructure. A limitation of App Engine is that operations must complete in under 60 seconds. However we have some operations, such as downloading multiple projects, that can exceed this time limit. However App Engine does provide a background mechanism, the Task Queue, where longer running operations can happen. This project is to re-factor long running operations to make use of the Task Queue.
-Expected Results: MIT App Inventor users will be able to download multiple projects, and or upload large projects without triggering the 60 second time limit.
-Knowledge Prerequisite: Java and the Google Web Toolkit as well as familiarity with Google App Engine.
-Difficulty and estimated time: Medium: 1-2 Months
-
-### Login Server Work
-Add Microsoft OAuth
-Add Apple OAuth
-
-### Proguard
