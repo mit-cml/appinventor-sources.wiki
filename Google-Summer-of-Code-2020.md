@@ -1,6 +1,6 @@
 # Introduction
 
-Please apply for GSoC 2019 through Google’s Site [GSoC '20 Website](https://summerofcode.withgoogle.com/get-started/). All applications have to go through Google.
+Please apply for GSoC 2020 through Google’s Site [GSoC '20 Website](https://summerofcode.withgoogle.com/get-started/). All applications have to go through Google.
 
 We have submitted an application for GSoC '20 and, if accepted, we will be receiving applications within the timeframe allocated by GSoC. Please consult the [GSoC '20 website](https://summerofcode.withgoogle.com/get-started/) for details. For bite-sized issues to work on as part of the community introduction phase, please see the [help wanted issue list](https://github.com/mit-cml/appinventor-sources/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22).
 
@@ -34,6 +34,23 @@ This is what you might expect from projects in the list below:
 Several projects involve the App Inventor Blocks editor. The main language used in these projects is JavaScript with the Google Closure and Blockly libraries.
 
 ### Blocks Debugger
+
+Brief explanation: Nobody writes perfect code, so a key skill that developers need to learn is how to effectively use tools for debugging code. App Inventor lacks debugging tools that are typically found in other development environments, such as the ability to review a stack trace when an error occurs, or to pause and resume execution when conditions are met to inspect the state of the program. This project will begin by implementing a stack capture and viewer tool, and time permitting will explore the challenges of implementing a "stepper" debugger.
+
+Difficulty and estimated time: Advanced. This project will take the whole summer, and is recommended for GSOC applicants who have some experience working with App Inventor already.
+
+Knowledge Prerequisite: JavaScript, and some Java. Familiarity with Scheme is highly desirable.
+
+Mentor: Evan Patton
+
+### Enumeration Blocks
+
+Brief explanation: In many parts of App Inventor, numeric constants are used for properties that would be better served by using enumerations, which could be internationalized to be more approachable to our audience. This project would take a prototype of an enumerations block, make the behaviors around enumerated blocks standard across the code base, and make the code production ready.
+
+Difficulty and estimated time: Moderate. We anticipate that this project will take the whole summer.
+
+Knowledge Prerequisite: JavaScript and Java.
+
 Mentor: Evan Patton
 
 ## Designer Projects
