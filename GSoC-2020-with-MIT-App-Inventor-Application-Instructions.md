@@ -28,7 +28,7 @@ Note that the projects list is just a source of ideas, and it will mostly change
 ### Experience with the development tools
 Look back at your answer to the short-answer question about experience with the various technologies used in App Inventor development.   For each technology where you indicated “extensive experience”, write a paragraph explaining your relevant experience.   Include links to actual code and documentation that you’ve written.
 
-Experience with teams, online developer communities and large code bases
+### Experience with teams, online developer communities and large code bases
 Describe what experience you’ve had working with other software developers and/or with large code bases.  This can include class projects and an excellent StackOverflow reputation.
 
 
