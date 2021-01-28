@@ -10,7 +10,7 @@ This is the list of projects we are proposing for the summer; you can choose one
 
 ### How to apply
 
-Follow [these instructions](https://docs.google.com/forms/d/1UVawTvNkJBj1_WamWVyzvBrwP9VouXVn3N10DEAitcg) to apply. Also note that you will have to go through the normal application in the [GSoC '21 website](https://summerofcode.withgoogle.com/get-started/) and register yourself as a student.
+Follow [these instructions](https://docs.google.com/forms/d/1hmD-KpAxbvrIe1k0smr7qGvfCxBvST6_KaJisw9nGFg) to apply. Also note that you will have to go through the normal application in the [GSoC '21 website](https://summerofcode.withgoogle.com/get-started/) and register yourself as a student.
 
 # Potential Projects
 
