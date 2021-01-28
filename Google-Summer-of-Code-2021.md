@@ -33,15 +33,17 @@ This is what you might expect from projects in the list below:
 ## Blocks Editor Projects
 Several projects involve the App Inventor Blocks editor. The main language used in these projects is JavaScript with the Google Closure and Blockly libraries.
 
-### Blocks Debugger
+### Drag a set of blocks
+Brief ex
 
-Brief explanation: Nobody writes perfect code, so a key skill that developers need to learn is how to effectively use tools for debugging code. App Inventor lacks debugging tools that are typically found in other development environments, such as the ability to review a stack trace when an error occurs, or to pause and resume execution when conditions are met to inspect the state of the program. This project will begin by implementing a stack capture and viewer tool, and time permitting will explore the challenges of implementing a "stepper" debugger.
+### Animation Improvements
+#### Set origin coordinates for image sprites using standard coordinates
+#### Glide block as in Scratch (https://www.youtube.com/watch?v=Ej0Gb_hwvZk)
+#### Set origin
+#### Touching -- currently treats all sprites as rectangles and checks for overlaps. This could be updated to a more useful algorithm
 
-Difficulty and estimated time: Advanced. This project will take the whole summer, and is recommended for GSOC applicants who have some experience working with App Inventor already.
+### Unified user interface around picking colors in both blocks and designer
 
-Knowledge Prerequisite: JavaScript, and some Java. Familiarity with Scheme is highly desirable.
-
-Mentor: Evan Patton
 
 
 ## Designer Projects
@@ -67,17 +69,9 @@ Knowledge Prerequisite: Java and familiarity with GWT.
 
 Difficulty and estimated time: Easy; 3 to 4 weeks including testing.
 
-### Drag a set of blocks
-
-### Unified user interface around picking colors in both blocks and designer
 
 ### Update to My Projects view - or alternative view
 
-### Animation Improvements
-#### Set origin coordinates for image sprites using standard coordinates
-#### Glide block as in Scratch
-#### Set origin
-#### Touching -- currently treats all sprites as rectangles and checks for overlaps. This could be updated to a more useful algorithm
 
 ## Component Projects
 
@@ -92,6 +86,8 @@ Knowledge prerequisite: JUnit, Roboelectric Android framework
 Difficulty and estimated time: Medium; meaningful work can be complete in 1-2 months. It can easily be extended into an all-summer project.
 
 ### GWT Unit Testing (Powermock)
+
+https://powermock.github.io/
 
 ## Prototypes and Proofs of concept
 This is a list of more research oriented projects. They might not be merged into the main repository straight away, but prototyping projects are very important in Open Source.
