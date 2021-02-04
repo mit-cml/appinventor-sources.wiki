@@ -1,12 +1,12 @@
 ## Questions to answer and instructions on how to apply
 
-Thank you for your interest in working on MIT App Inventor through Google Summer of Code.  To apply, complete the application form at the bottom of this page.  The application period runs from March 16 - 31, 2020.
+Thank you for your interest in working on MIT App Inventor through Google Summer of Code.  To apply, complete the application form at the bottom of this page.  The application period runs from March 29, 2021 - April 13, 2021.
 
 ## The form asks you to provide:
 
 * Short-answer questions: enter your answers directly on the form.
 * Long-answer questions: put your answers on web pages and enter the URLs on the form.  Make sure that the web pages are publicly readable and that they can be read directly by a browser, not as documents that need to be opened with other applications.  We will not open Word documents, PDF files, etc.   Include your name and email address at the top of each page and the question title before each answer.  You may include multiple answers on a single page, but make it clear which answer corresponds to which question.
-* Application challenges: Two tasks have to be completed as part of your application.You application must address both challenges in order to be  considered:
+* Application challenges: Two tasks have to be completed as part of your application. You application must address both challenges in order to be  considered:
 * * Challenge 1: creating a non-trivial app
 * * Challenge 2: design challenge
 * Supply the name and email address of someone who can provide a recommendation for you.
