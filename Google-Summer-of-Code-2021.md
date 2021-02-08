@@ -17,11 +17,7 @@ Follow [these instructions](https://docs.google.com/forms/d/1hmD-KpAxbvrIe1k0smr
 This is what you might expect from projects in the list below:
 * Brief explanation: An explanation of what the project is about. Please note that this might be just an idea, and as part of your work in the project you will be defining and scoping the project.
 
-* Expected results: What would be expected from this particular project at the end of the summer. Again, this might not be super specific at this stage, and the expected results might change and be redefined during the summer.
-
 * Knowledge Prerequisite: A brief list of the technologies needed in order to work on this project.
-
-* Difficulty and estimated time: An estimation of the effort needed for the particular project (legend: `Easy || Medium || Hard`) and a rough estimation if the project would take the whole summer, or less than that.
 
 * Mentor: The currently active team member you will probably be working with during the summer (this can also change depending on which projects are chosen).
 
@@ -33,8 +29,11 @@ This is what you might expect from projects in the list below:
 ## Blocks Editor Projects
 Several projects involve the App Inventor Blocks editor. The main language used in these projects is JavaScript with the Google Closure and Blockly libraries.
 
+Knowledge Prerequisites: javascript. The Blocks Editor is written primarily in javascript. Java and GWT are also useful.
+
 ### Drag a set of blocks
-Brief ex
+Brief explanation: A feature allowing a user to drag-select multiple blocks and move them as a group as shown in the example image
+![](https://community.appinventor.mit.edu/uploads/default/original/3X/9/7/97b50315508b386bc2a244aec39a076843851814.png)
 
 ### Animation Improvements
 #### Set origin coordinates for image sprites using standard coordinates
