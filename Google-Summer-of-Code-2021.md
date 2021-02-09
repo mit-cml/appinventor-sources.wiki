@@ -35,14 +35,13 @@ Knowledge Prerequisites: javascript. The Blocks Editor is written primarily in j
 Brief explanation: A feature allowing a user to drag-select multiple blocks and move them as a group as shown in the example image
 ![](https://community.appinventor.mit.edu/uploads/default/original/3X/9/7/97b50315508b386bc2a244aec39a076843851814.png)
 
-### Animation Improvements
-#### Set origin coordinates for image sprites using standard coordinates
-#### Glide block as in Scratch (https://www.youtube.com/watch?v=Ej0Gb_hwvZk)
-#### Set origin
-#### Touching -- currently treats all sprites as rectangles and checks for overlaps. This could be updated to a more useful algorithm
-
 ### Unified user interface around picking colors in both blocks and designer
+Brief explanation: Different representations for colors are used in different places in MIT App Inventor.
+* The GUI color picker used in the designer (e.g. BackgroundColor) is HEX
+* The Blocks Editor uses RGB for blocks in the Colors drawer
+* The "Do It" testing command, accessed by right-clicking a collection of blocks, uses an integer
 
+Change all colors to use the same representation.
 
 
 ## Designer Projects
@@ -66,13 +65,21 @@ Expected results: A new layout for the My Projects page from which a new set of 
 
 Knowledge Prerequisite: Java and familiarity with GWT.
 
-Difficulty and estimated time: Easy; 3 to 4 weeks including testing.
-
 
 ### Update to My Projects view - or alternative view
 
 
 ## Component Projects
+These projects involve component code that runs on Android devices. 
+Knowledge prerequisite: Java
+
+### Animation Improvements
+Brief explanation: The sprite animation features of MIT App Inventor have lots of room for improvement. Some suggestions are:
+* Set origin coordinates for image sprites using standard coordinates
+* Glide block as in Scratch (https://www.youtube.com/watch?v=Ej0Gb_hwvZk)
+* Touching: The current algorithm that checks for sprites touching each other treats them as rectangles and checks for overlaps. This could be updated to a more useful algorithm
+
+## Testing Projects
 
 ### Automated Component Testing
 
@@ -94,7 +101,7 @@ This is a list of more research oriented projects. They might not be merged into
 ### Built-In Block Extensions
 Add the ability to add built-in blocks 
 Extensions Library
-Brief Explanation: As described in the previous project, we now have the ability to add external extensions to App Inventor. We would like to host a library of potential extensions that people might want to add to their projects. This might include extensions that use Bluetooth Low Energy to interface with the Internet of Things. Remote sensors, Arduino’s or other external devices that someone might want to interact with from their phone or tablet.
+Brief Explanation: We have the ability to add external extensions to App Inventor. We would like to host a library of potential extensions that people might want to add to their projects. This might include extensions that use Bluetooth Low Energy to interface with the Internet of Things. Remote sensors, Arduino’s or other external devices that someone might want to interact with from their phone or tablet.
 
 Expected results: A working extension that performs a useful task that can be loaded into App Inventor.
 
