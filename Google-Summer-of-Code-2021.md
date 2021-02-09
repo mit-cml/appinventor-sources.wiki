@@ -66,9 +66,6 @@ Expected results: A new layout for the My Projects page from which a new set of 
 Knowledge Prerequisite: Java and familiarity with GWT.
 
 
-### Update to My Projects view - or alternative view
-
-
 ## Component Projects
 These projects involve component code that runs on Android devices. 
 Knowledge prerequisite: Java
