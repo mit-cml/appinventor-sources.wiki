@@ -136,6 +136,18 @@ The sprite animation features of MIT App Inventor have lots of room for improvem
 
 **Potential Mentors:** Evan Patton, Susan Lane, or Li Li
 
+### Custom Font Support
+
+**Brief Explanation:** An oft-requested feature in App Inventor is the ability to add custom fonts to a user interface, which would allow for more flexible designs.
+
+**Technical Difficulty:** Medium
+
+**Estimated Time:** 100 hours, plus some additional time for integration across other projects
+
+**Knowledge Prequisites:**: Java, Android, and some JavaScript knowledge needed
+
+**Potential Mentors:** Li Li, Susan Lane, or Evan Patton
+
 ## Testing Projects
 
 While not as glamorous as some of the other projects, testing is critical to making sure regressions are added to the App Inventor code base. Projects in this category explore ways in which to shore up App Inventor's test suite to ensure that future changes don't negatively impact end users.
