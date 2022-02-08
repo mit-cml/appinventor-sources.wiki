@@ -10,7 +10,7 @@ This is the list of projects we are proposing for the summer; you can choose one
 
 ### How to apply
 
-Follow [these instructions](https://docs.google.com/forms/d/1KszYyfvZPyfi6yadBktK8LqyRNCRUMZMeTNtONMyhYw) to apply. Also note that you will have to go through the normal application in the [GSoC website](https://summerofcode.withgoogle.com/get-started/) and register yourself as a student.
+[Our application form for GSoC 2022 is here](https://docs.google.com/forms/d/1KszYyfvZPyfi6yadBktK8LqyRNCRUMZMeTNtONMyhYw). Additional instructions are linked from the application form.
 
 # Potential Projects
 
