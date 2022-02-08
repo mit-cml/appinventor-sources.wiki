@@ -1,6 +1,6 @@
 ## Questions to answer and instructions on how to apply
 
-Thank you for your interest in working on MIT App Inventor through Google Summer of Code.  To apply, complete the application form at the bottom of this page.  The application period runs from March 29, 2021 - April 13, 2021.
+Thank you for your interest in working on MIT App Inventor through Google Summer of Code.  To apply, complete the application form at the bottom of this page.  Our application deadline is the same as Google's application deadline, and you must apply both places. Please refer to [Google's Summer of Code Page](https://summerofcode.withgoogle.com/) for the application timeline.
 
 ## The form asks you to provide:
 
