@@ -83,15 +83,15 @@ A number of improvements for the Designer view. This part of the system is built
 
 **Potential Mentors:** Evan Patton or Jeff Schiller
 
-### Folder implementation for organizing projects
+### Folder implementation for redesigned user interface
 
-**Brief Explanation:** 
+**Brief Explanation:** App Inventor is in the middle of a user interface overhaul. As part of the overhaul, we want to add project folders to the Explorer view, including drag-drop sorting and compatibility with mobile screens.
 
 **Technical Difficulty:** Medium
 
 **Estimated Time:** 175 hours
 
-**Knowldge Prerequisite:** Java, familiarity with GWT
+**Knowledge Prerequisite:** Java, familiarity with GWT, UIBinder, CSS
 
 **Potential Mentors:** Susan Lane
 
