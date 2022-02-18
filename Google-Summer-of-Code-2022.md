@@ -46,11 +46,26 @@ Knowledge Prerequisites: javascript. The Blocks Editor is written primarily in j
 
 **Technical Difficulty:** Medium
 
-**Estimated Time Commitment:** 175 hours
+**Estimated Time Commitment:** 350 hours
 
 **Knowledge Prerequisite:** JavaScript, familiarity with Blockly a plus
 
 **Potential Mentors:** Evan Patton or Li Li
+
+### Search integration with Blockly editor
+
+**Brief Explanation:** ??
+
+**Technical Difficulty:** Medium
+
+**Estimated Time Commitment:** 175 hours
+
+**Knowledge Prerequisite:** JavaScript, familiarity with Blockly a plus
+
+**Potential Mentors:** ??
+ - 175
+Functional operators in the blocks editor - 350
+
 
 ## Designer Projects
 
@@ -68,17 +83,27 @@ A number of improvements for the Designer view. This part of the system is built
 
 **Potential Mentors:** Evan Patton or Jeff Schiller
 
-### Shortcuts for project actions
+### Folder implementation for organizing projects
 
-**Brief Explanation:** It would be very useful to be able to download the sources or the apk directly from the projects page.
-
-**Expected Results:** A new layout for the My Projects page from which a new set of options for downloading different packages are shown. There's some initial work done on this so it could be expanded during the summer.
+**Brief Explanation:** 
 
 **Technical Difficulty:** Medium
 
-**Estimated Time:** 100 hours
+**Estimated Time:** 175 hours
 
-**Knowledge Prerequisite:** Java and familiarity with GWT.
+**Knowldge Prerequisite:** Java, familiarity with GWT
+
+**Potential Mentors:** Susan Lane
+
+### Designer redesign working about 75% - 350
+
+**Brief Explanation:** 
+
+**Technical Difficulty:** Medium
+
+**Estimated Time:** 175 hours
+
+**Knowldge Prerequisite:** Java, familiarity with GWT
 
 **Potential Mentors:** Susan Lane
 
@@ -86,7 +111,29 @@ A number of improvements for the Designer view. This part of the system is built
 
 These projects involve component code that runs on Android devices. Knowledge of Java and Android is a requirement for these projects.
 
+### Implement Teachable Machine model
 
+**Brief Explanation:** 
+
+**Technical Difficulty:** Hard
+
+**Estimated Time:** 250 hours
+
+**Knowldge Prerequisite:** Java, familiarity with GWT
+
+**Potential Mentors:** Evan Patton or Li Li
+
+### Implement AR components
+
+**Brief Explanation:** 
+
+**Technical Difficulty:** Medium
+
+**Estimated Time:** 175 hours
+
+**Knowldge Prerequisite:** Java, familiarity with GWT
+
+**Potential Mentors:** Evan Patton or Li Li
 
 ## Testing Projects
 
@@ -147,3 +194,31 @@ This is a list of more research oriented projects. They might not be merged into
 **Estimated Time:** 140 hours of development with some time for user acceptance testing
 
 **Potential Mentors:** Jeff Schiller or Evan Patton
+
+### Security for Visible Extensions
+
+**Brief Explanation:** 
+
+**Knowledge Prerequisite:** 
+
+**Technical Difficulty:** Difficult
+
+**Estimated Time:** 350
+
+**Potential Mentors:** Jeff Schiller or Evan Patton
+
+### Assets Library
+
+**Brief Explanation:** 
+
+**Expected Results:** A working extension that performs a useful task that can be loaded into App Inventor.
+
+**Knowledge Prerequisites:** JavaScript and Scheme required, Java knowledge a plus
+
+**Technical Difficulty**: Medium
+
+**Estimated Time:** 175 hours
+
+**Potential Mentors:** Evan Patton or Jeff Schiller
+
+
