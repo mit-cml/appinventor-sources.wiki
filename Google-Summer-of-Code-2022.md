@@ -63,9 +63,18 @@ Knowledge Prerequisites: javascript. The Blocks Editor is written primarily in j
 **Knowledge Prerequisite:** JavaScript, familiarity with Blockly a plus
 
 **Potential Mentors:** ??
- - 175
-Functional operators in the blocks editor - 350
 
+### Functional operators in the blocks editor
+
+**Brief Explanation:** ??
+
+**Technical Difficulty:** Medium
+
+**Estimated Time Commitment:** 350 hours
+
+**Knowledge Prerequisite:** JavaScript, familiarity with Blockly a plus
+
+**Potential Mentors:** ??
 
 ## Designer Projects
 
@@ -79,7 +88,7 @@ A number of improvements for the Designer view. This part of the system is built
 
 **Estimated Time:** 175 hours
 
-**Knowldge Prerequisite:** Java, familiarity with GWT, comfortability with REST APIs, specifically the Discourse API
+**Knowledge Prerequisite:** Java, familiarity with GWT, comfortability with REST APIs, specifically the Discourse API
 
 **Potential Mentors:** Evan Patton or Jeff Schiller
 
@@ -95,15 +104,15 @@ A number of improvements for the Designer view. This part of the system is built
 
 **Potential Mentors:** Susan Lane
 
-### Designer redesign working about 75% - 350
+### Folder implementation for redesigned user interface
 
-**Brief Explanation:** 
+**Brief Explanation:** App Inventor has properties feature called Blocks Toolkit, which is found on the Screen1 properties of a project. This is a powerful feature that allows the user to work with a subset of the existing components and blocks. The full array of App Inventor features can be overwhelming, particularly to beginners. The problem is that the feature as it exists in properties can't be used by the beginners who need it most. We would like to make toolkits configurable from the New Project wizard. Doing so will require redesigning some of the project creation logic.
 
 **Technical Difficulty:** Medium
 
 **Estimated Time:** 175 hours
 
-**Knowldge Prerequisite:** Java, familiarity with GWT
+**Knowledge Prerequisite:** Java, familiarity with GWT
 
 **Potential Mentors:** Susan Lane
 
