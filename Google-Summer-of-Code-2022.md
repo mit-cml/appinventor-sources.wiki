@@ -124,23 +124,23 @@ These projects involve component code that runs on Android devices. Knowledge of
 
 **Brief Explanation:** 
 
-**Technical Difficulty:** Hard
+**Technical Difficulty:** Medium
 
-**Estimated Time:** 250 hours
+**Estimated Time:** 175 hours
 
-**Knowldge Prerequisite:** Java, familiarity with GWT
+**Knowledge Prerequisite:** Java, Android development
 
 **Potential Mentors:** Evan Patton or Li Li
 
 ### Implement AR components
 
-**Brief Explanation:** 
+**Brief Explanation:** Augmented reality components have been built for App Inventor's iOS companion. Equivalent components need to be built for Android.
 
-**Technical Difficulty:** Medium
+**Technical Difficulty:** Hard
 
-**Estimated Time:** 175 hours
+**Estimated Time:** 350 hours
 
-**Knowldge Prerequisite:** Java, familiarity with GWT
+**Knowledge Prerequisite:** Java, Android development
 
 **Potential Mentors:** Evan Patton or Li Li
 
