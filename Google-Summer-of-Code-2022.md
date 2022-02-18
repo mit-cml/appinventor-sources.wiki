@@ -75,7 +75,7 @@ A number of improvements for the Designer view. This part of the system is built
 
 **Brief Explanation:** App Inventor provides a forum for support inquiries. Often, people using App Inventor are looking for issues debugging an issue in their projects. This feature would provide a user interface to open an issue in the forum directly from App Inventor and include a copy of the active project.
 
-**Technical Difficulty:** Hard
+**Technical Difficulty:** Medium
 
 **Estimated Time:** 175 hours
 
