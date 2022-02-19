@@ -54,7 +54,7 @@ Knowledge Prerequisites: javascript. The Blocks Editor is written primarily in j
 
 ### Search integration with Blockly editor
 
-**Brief Explanation:** ??
+**Brief Explanation:** Implement search of the blocks workspace using the [Blockly Workspace Search](https://www.npmjs.com/package/@blockly/plugin-workspace-search) plugin, making App Inventor specific adjustments as needed.
 
 **Technical Difficulty:** Medium
 
@@ -62,19 +62,19 @@ Knowledge Prerequisites: javascript. The Blocks Editor is written primarily in j
 
 **Knowledge Prerequisite:** JavaScript, familiarity with Blockly a plus
 
-**Potential Mentors:** ??
+**Potential Mentors:** Li Li
 
 ### Functional operators in the blocks editor
 
-**Brief Explanation:** ??
+**Brief Explanation:** Implement new blocks for the App Inventor community commonly found in functional programming, such as `map`, `reduce`, etc.
 
 **Technical Difficulty:** Medium
 
 **Estimated Time Commitment:** 350 hours
 
-**Knowledge Prerequisite:** JavaScript, familiarity with Blockly a plus
+**Knowledge Prerequisite:** JavaScript, Scheme
 
-**Potential Mentors:** ??
+**Potential Mentors:** Hal Abelson or Evan Patton
 
 ## Designer Projects
 
@@ -122,7 +122,7 @@ These projects involve component code that runs on Android devices. Knowledge of
 
 ### Implement Teachable Machine model
 
-**Brief Explanation:** 
+**Brief Explanation:** Implement a new component for App Inventor that can embed machine learning models trained with Google's [Teachable Machine](https://teachablemachine.withgoogle.com/).
 
 **Technical Difficulty:** Medium
 
@@ -134,7 +134,7 @@ These projects involve component code that runs on Android devices. Knowledge of
 
 ### Implement AR components
 
-**Brief Explanation:** Augmented reality components have been built for App Inventor's iOS companion. Equivalent components need to be built for Android.
+**Brief Explanation:** Augmented reality components have been built for App Inventor's iOS companion. Equivalent components need to be built for Android. Interested parties should read the [M.Eng. thesis](https://dspace.mit.edu/handle/1721.1/123016) by Nichole Clarke.
 
 **Technical Difficulty:** Hard
 
@@ -206,9 +206,9 @@ This is a list of more research oriented projects. They might not be merged into
 
 ### Security for Visible Extensions
 
-**Brief Explanation:** 
+**Brief Explanation:** A previous GSOC project explored implementing visible extensions for App Inventor using nested iframes to embed component logic. Before this can be deployed, the security needs to be hardened so that malicious extension code is not run in the user's browser.
 
-**Knowledge Prerequisite:** 
+**Knowledge Prerequisite:** JavaScript, browser security mechanisms, familiarity with XSS and other security issues
 
 **Technical Difficulty:** Difficult
 
@@ -218,7 +218,7 @@ This is a list of more research oriented projects. They might not be merged into
 
 ### Assets Library
 
-**Brief Explanation:** 
+**Brief Explanation:** Allow users to upload sets of assets to be imported easily into different projects.
 
 **Expected Results:** A working extension that performs a useful task that can be loaded into App Inventor.
 
