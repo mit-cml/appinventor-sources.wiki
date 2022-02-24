@@ -106,7 +106,7 @@ A number of improvements for the Designer view. This part of the system is built
 
 ### Integrate Blocks Toolkit with new project wizard
 
-**Brief Explanation:** App Inventor has properties feature called Blocks Toolkit, which is found on the Screen1 properties of a project. This is a powerful feature that allows the user to work with a subset of the existing components and blocks. The full array of App Inventor features can be overwhelming, particularly to beginners. The problem is that the feature as it exists in properties can't be used by the beginners who need it most. We would like the user to be able to choose a toolkit from the New Project wizard. Doing so will require th3e refactor of the project creation logic.
+**Brief Explanation:** App Inventor has properties feature called Blocks Toolkit, which is found on the Screen1 properties of a project. This is a powerful feature that allows the user to work with a subset of the existing components and blocks. The full array of App Inventor features can be overwhelming, particularly to beginners. The problem is that the feature as it exists in properties can't be used by the beginners who need it most. We would like the user to be able to choose a toolkit from the New Project wizard. Doing so will require a refactor of the project creation logic.
 
 **Technical Difficulty:** Medium
 
