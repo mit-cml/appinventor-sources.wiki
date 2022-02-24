@@ -94,7 +94,7 @@ A number of improvements for the Designer view. This part of the system is built
 
 ### Folder implementation for redesigned user interface
 
-**Brief Explanation:** App Inventor is in the middle of a user interface overhaul. As part of the overhaul, we want to add project folders to the Explorer view, including drag-drop sorting and compatibility with mobile screens.
+**Brief Explanation:** App Inventor is in the middle of a user interface overhaul. As part of the overhaul, we want to add project folders to the Explorer view, including moving projects via drag-drop and compatibility with mobile screens.
 
 **Technical Difficulty:** Medium
 
@@ -104,9 +104,9 @@ A number of improvements for the Designer view. This part of the system is built
 
 **Potential Mentors:** Susan Lane
 
-### Folder implementation for redesigned user interface
+### Integrate Blocks Toolkit with new project wizard
 
-**Brief Explanation:** App Inventor has properties feature called Blocks Toolkit, which is found on the Screen1 properties of a project. This is a powerful feature that allows the user to work with a subset of the existing components and blocks. The full array of App Inventor features can be overwhelming, particularly to beginners. The problem is that the feature as it exists in properties can't be used by the beginners who need it most. We would like to make toolkits configurable from the New Project wizard. Doing so will require redesigning some of the project creation logic.
+**Brief Explanation:** App Inventor has properties feature called Blocks Toolkit, which is found on the Screen1 properties of a project. This is a powerful feature that allows the user to work with a subset of the existing components and blocks. The full array of App Inventor features can be overwhelming, particularly to beginners. The problem is that the feature as it exists in properties can't be used by the beginners who need it most. We would like the user to be able to choose a toolkit from the New Project wizard. Doing so will require th3e refactor of the project creation logic.
 
 **Technical Difficulty:** Medium
 
