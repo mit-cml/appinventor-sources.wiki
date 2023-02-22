@@ -49,7 +49,7 @@ Knowledge Prerequisites: javascript. The Blocks Editor is written primarily in j
 
 **Knowledge Prerequisite:** JavaScript, familiarity with Blockly a plus
 
-**Potential Mentors:** Li Li
+**Potential Mentors:** 
 
 
 ## Designer Projects
@@ -83,7 +83,7 @@ These projects involve component code that runs on Android devices. Knowledge of
 
 **Knowledge Prerequisite:** Java, Android development
 
-**Potential Mentors:** Evan Patton or Li Li
+**Potential Mentors:** Evan Patton 
 
 ### Implement AR components
 
@@ -95,7 +95,7 @@ These projects involve component code that runs on Android devices. Knowledge of
 
 **Knowledge Prerequisite:** Java, Android development
 
-**Potential Mentors:** Evan Patton or Li Li
+**Potential Mentors:** Evan Patton or 
 
 ## Testing Projects
 Testing is critical to making sure regressions are added to the App Inventor code base. Projects in this category explore ways in which to shore up App Inventor's test suite to ensure that future changes don't negatively impact end users.
@@ -124,7 +124,7 @@ Testing is critical to making sure regressions are added to the App Inventor cod
 
 **Estimated Time:** Anywhere from 80 hours up to 175 hours depending on the number of tests written
 
-**Potential Mentors:** Susan Lane, Li Li, or Evan Patton
+**Potential Mentors:** Susan Lane  or Evan Patton
 
 ## Prototypes and Proofs of concept
 
