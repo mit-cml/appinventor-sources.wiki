@@ -100,11 +100,19 @@ Note: The GSoC applicant needs to have access to a Mac computer. We can't provid
  ### iOS versions of Kodular components
 We are working with [Kodular](https://creator.kodular.io) to implement some of their component in App Inventor. These components will need iOS implementations in addition to Android.
 
-Of particular interest: Cardview component
+Of particular interest: Cardview component.
 
-  ** Technical Difficulty:** Medium or Hard
-  ** Potential Mentors:** Diego or Vishwas
-  ** This listing is not complete yet **
+
+  **Technical Difficulty:** Medium or Hard
+
+  **Estimated Time:** 175 or  350 hours
+
+  **Knowledge Prerequisite:** Swift
+
+  **Potential Mentors:** Diego or Vishwas
+
+  **This listing is not yet complete**
+
 
  ### Better behavior for unimplemented components
 Currently, when an Android-only component is added to a project and loaded into the iOS Companion, the app just crashes. We would like our iOS Companion to be able to detect that it is trying to load an unimplemented component and present the user with useful information about it. We would also like the app to run if it is possible without the unimplemented component.
