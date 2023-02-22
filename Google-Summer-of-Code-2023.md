@@ -54,48 +54,73 @@ Knowledge Prerequisites: javascript. The Blocks Editor is written primarily in j
 
 ## Designer Projects
 
-A number of improvements for the Designer view. This part of the system is built mainly with Java using the Google Web Toolkit.
+Improvements for the Designer view. This part of the system is built mainly with Java using the Google Web Toolkit.
+
+ ### Project Properties Dialog 
+Currently, the properties for the Screen1 form contains a number of project-wide properties such as App Name and Theme. We want these properties separated from the component and maintained on a separate dialog on the designer view. 
+
+  **Technical Difficulty:** Medium
+
+  **Estimated Time:** 175 hours
+
+  **Knowledge Prerequisite:** Java, GWT
+
+  **Potential Mentors:** Evan Patton, Susan Lane
+
+ ### Dynamic notification of whether a component is implemented in iOS
+We now support an iOS companion, but not all components have been implemented in iOS yet. There is currently no way for the user to know if a component is implemented in iOS. We would like to make this information available to the user in the designer. Information about component properties is defined in the Android component code in the components project [here](https://github.com/mit-cml/appinventor-sources/tree/master/appinventor/components/src/com/google/appinventor/components/runtime). We expect that this project would require some changes to the annotations to allow us to specify whether the component is also available in iOS.
+
+  **Technical Difficulty:** Medium
+
+  **Estimated Time:** 175 hours
+
+  **Knowledge Prerequisite:** Java, GWT, Android development
+
+  **Potential Mentors:** Evan Patton, Susan Lane
 
 
-### Integrate Blocks Toolkit with new project wizard
+## iOS Projects
+ ### iOS versions of Android components 
+MIT App Inventor was original written to build projects for Android. We have released an iOS version of the Companion, but there are still components that have not been ported. The current status of iOS component development can be found at [Does App Inventor Run on iOS?](http://doesappinventorrunonios.com/). This components are implemented for Android, and the Java source can be used as reference for the swift implementation. Most components with substantial unimplemented features could make a good project. 
 
-**Brief Explanation:** App Inventor has properties feature called Blocks Toolkit, which is found on the Screen1 properties of a project. This is a powerful feature that allows the user to work with a subset of the existing components and blocks. The full array of App Inventor features can be overwhelming, particularly to beginners. The problem is that the feature as it exists in properties can't be used by the beginners who need it most. We would like the user to be able to choose a toolkit from the New Project wizard. Doing so will require a refactor of the project creation logic.
+Exclude: Lego Minstorms, Chart Component, Bluetooth
 
-**Technical Difficulty:** Medium
+Of particular interest: File component (under Storage), ListView (under User Interface), several sensor components for sensors supported by iOS. Not all sensors can be ported to iOS due to lack of hardware support.
 
-**Estimated Time:** 175 hours
+Note: The GSoC applicant needs to have access to a Mac computer. We can't provide this. 
 
-**Knowledge Prerequisite:** Java, familiarity with GWT
+  **Technical Difficulty:** Medium or Hard
 
-**Potential Mentors:** Susan Lane
+  **Estimated Time:** 175 or  350 hours
 
-## Component Projects
+  **Knowledge Prerequisite:** Swift
 
-These projects involve component code that runs on Android devices. Knowledge of Java and Android is a requirement for these projects.
+  **Potential Mentors:** Evan Patton, Susan Lane
 
-### Implement Teachable Machine model
+ ### iOS versions of Kodular components
+We are working with [Kodular](https://creator.kodular.io) to implement some of their component in App Inventor. These components will need iOS implementations in addition to Android.
 
-**Brief Explanation:** Implement a new component for App Inventor that can embed machine learning models trained with Google's [Teachable Machine](https://teachablemachine.withgoogle.com/).
+Of particular interest: Cardview component
 
-**Technical Difficulty:** Medium
+  ** Technical Difficulty:** Medium or Hard
+  ** Potential Mentors:** Diego or Vishwas
+  ** This listing is not complete yet **
 
-**Estimated Time:** 175 hours
+ ### Better behavior for unimplemented components
+Currently, when an Android-only component is added to a project and loaded into the iOS Companion, the app just crashes. We would like our iOS Companion to be able to detect that it is trying to load an unimplemented component and present the user with useful information about it. We would also like the app to run if it is possible without the unimplemented component.
 
-**Knowledge Prerequisite:** Java, Android development
+  **Technical Difficulty:** Medium
 
-**Potential Mentors:** Evan Patton 
+  **Estimated Time:** 175 
 
-### Implement AR components
+  **Knowledge Prerequisite:** Swift
 
-**Brief Explanation:** Augmented reality components have been built for App Inventor's iOS companion. Equivalent components need to be built for Android. Interested parties should read the [M.Eng. thesis](https://dspace.mit.edu/handle/1721.1/123016) by Nichole Clarke.
+  **Potential Mentors:** Evan Patton, Susan Lane
 
-**Technical Difficulty:** Hard
 
-**Estimated Time:** 350 hours
+## New Component Projects
+No new components suggested this year. We're focusing on porting what we have to iOS.
 
-**Knowledge Prerequisite:** Java, Android development
-
-**Potential Mentors:** Evan Patton or 
 
 ## Testing Projects
 Testing is critical to making sure regressions are added to the App Inventor code base. Projects in this category explore ways in which to shore up App Inventor's test suite to ensure that future changes don't negatively impact end users.
