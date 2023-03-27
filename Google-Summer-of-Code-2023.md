@@ -83,9 +83,9 @@ We now support an iOS companion, but not all components have been implemented in
  ### iOS versions of Android components 
 MIT App Inventor was original written to build projects for Android. We have released an iOS version of the Companion, but there are still components that have not been ported. The current status of iOS component development can be found at [Does App Inventor Run on iOS?](http://doesappinventorrunonios.com/). This components are implemented for Android, and the Java source can be used as reference for the swift implementation. Most components with substantial unimplemented features could make a good project. 
 
-Exclude: Lego Minstorms, Chart Component, Bluetooth
+Exclude: Lego Mindstorms
 
-Of particular interest: File component (under Storage), ListView (under User Interface), several sensor components for sensors supported by iOS. Not all sensors can be ported to iOS due to lack of hardware support.
+Of particular interest: File component (under Storage), ListView (under User Interface), several sensor components for sensors supported by iOS (Not all sensors can be ported to iOS due to lack of hardware support), Spreadsheet, Chart, BluetoothLE, Micro:bit, AI extensions
 
 Note: The GSoC applicant needs to have access to a Mac computer. We can't provide this. 
 
@@ -95,7 +95,7 @@ Note: The GSoC applicant needs to have access to a Mac computer. We can't provid
 
   **Knowledge Prerequisite:** Swift
 
-  **Potential Mentors:** Evan Patton, Susan Lane
+  **Potential Mentors:** Evan Patton, Susan Lane, David Kim
 
  ### iOS versions of Kodular components
 We are working with [Kodular](https://creator.kodular.io) to implement some of their component in App Inventor. These components will need iOS implementations in addition to Android.
