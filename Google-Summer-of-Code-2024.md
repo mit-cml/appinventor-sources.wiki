@@ -164,27 +164,9 @@ Currently, when an Android-only component is added to a project and loaded into 
   **Potential Mentors:** Evan Patton, Susan Lane
 
 
-## New Component Projects
-Javascript security for Visual Component Extensions – Large, Advanced. (https://github.com/mit-cml/appinventor-sources/pull/2223). Need tightly contained environment, possibly a limited javascript interpreter. Webworkers? Block javascript from making external calls. Also could use web assembly. This involves some architecture and design work with the App Inventor team.
-
-
-### Extensions Library
-
-**Brief Explanation:** We have the ability to add external extensions to App Inventor. We would like to host a library of potential extensions that people might want to add to their projects. This might include extensions that use Bluetooth Low Energy to interface with the Internet of Things. Remote sensors, Arduino’s or other external devices that someone might want to interact with from their phone or tablet.
-
-**Knowledge Prerequisite:** Java and JavaScript
-
-**Technical Difficulty:** Medium
-
-**Estimated Time:** 140 hours of development with some time for user acceptance testing
-
-**Potential Mentors:** Jeff Schiller or Evan Patton
-
 ### Security for Visible Extensions
 
-**Brief Explanation:** A previous GSOC project explored implementing visible extensions for App Inventor using nested iframes to embed component logic. Before this can be deployed, the security needs to be hardened so that malicious extension code is not run in the user's browser.
-
-**Knowledge Prerequisite:** JavaScript, browser security mechanisms, familiarity with XSS and other security issues
+**Brief Explanation:** A previous GSOC project explored implementing visible extensions for App Inventor using nested iframes to embed component logic (https://github.com/mit-cml/appinventor-sources/pull/2223). Before this can be deployed, the security needs to be hardened so that malicious extension code is not run in the user's browser. This involves some architecture and design work with the App Inventor team. Options we have considered include Webworkers, a limited javascript interpreter, web assembly.
 
 **Technical Difficulty:** Difficult
 
@@ -206,4 +188,15 @@ Javascript security for Visual Component Extensions – Large, Advanced. (https:
 
 **Potential Mentors:** Evan Patton or Jeff Schiller
 
+### Extensions Library
+
+**Brief Explanation:** We have the ability to add external extensions to App Inventor. We would like to host a library of potential extensions that people might want to add to their projects. This might include extensions that use Bluetooth Low Energy to interface with the Internet of Things. Remote sensors, Arduino’s or other external devices that someone might want to interact with from their phone or tablet.
+
+**Knowledge Prerequisite:** Java and JavaScript
+
+**Technical Difficulty:** Medium
+
+**Estimated Time:** 140 hours of development with some time for user acceptance testing
+
+**Potential Mentors:** Jeff Schiller or Evan Patton
 
