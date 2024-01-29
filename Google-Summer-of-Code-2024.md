@@ -72,6 +72,36 @@ Build these sites as property editors in core App Inventor.
 **Potential Mentors:** Jeff Schiller
 
 
+## Designer Projects
+
+Improvements for the Designer view. This part of the system is built mainly with Java using the Google Web Toolkit.
+
+ ### Responsive (Mobile phone) layout
+
+**Brief Explanation:** In 2023, App Inventor rolled out an extensive refactor of our user interface to support GWT's UiBinder framework. This allows us to provide multiple user interface layouts based on device or user preferences. We see a growing number of users accessing App Inventor with mobile phones, and handheld devices are globally more accessible than desktops or laptops. We would like to provide a user interface option that makes App Inventor a more practical option for small screens. 
+
+**Technical Difficulty:** Medium
+
+**Estimated Time Commitment:** 350 hours
+
+**Knowledge Prerequisites:** Java, GWT, UiBinder.
+
+**Potential Mentors:** Susan Lane
+
+
+ ### Keyboard navigation
+
+**Brief Explanation:** App Inventor has poor and inconsistent keyboard navigation. We would like to increase our accessibility to users by implementing a consistent system of keyboard-based navigation and hotkeys.
+
+**Technical Difficulty:** Medium
+
+**Estimated Time Commitment:** 350 hours
+
+**Knowledge Prerequisites:** Java, GWT, UiBinder.
+
+**Potential Mentors:** Susan Lane
+
+
 ## Blocks Editor Projects
 
 Several projects involve the App Inventor Blocks editor. The main language used in these projects is JavaScript with the Google Closure and Blockly libraries.
@@ -92,20 +122,6 @@ Knowledge Prerequisites: javascript. The Blocks Editor is written primarily in j
 **Knowledge Prerequisites:** Javascript
 
 **Potential Mentors:** Evan Patton
-
-
-## Designer Projects
-
-Improvements for the Designer view. This part of the system is built mainly with Java using the Google Web Toolkit.
-
- ### Responsive (Mobile phone) layout
-
- ### Keyboard navigation
-
- ### Screen reader support 
- Would need to be in pieces
-
-
 
 
 ## iOS Projects
