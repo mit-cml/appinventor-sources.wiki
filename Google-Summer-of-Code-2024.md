@@ -14,6 +14,8 @@ Below is the list of projects we are proposing for the summer; you can choose on
 
 [Our application form for GSoC 2024 is here](https://docs.google.com/forms/d/1H5KeTWtPB5yCYuApZAIb4ND7UFcOCuUDXL7rK9gpUZo). Additional instructions are linked from the application form.
 
+Please note that GSoC is not open for proposals until March 18, and our form will not be open for proposals until then.
+
 # Potential Projects
 
 This is what you might expect from projects in the list below:
