@@ -110,6 +110,25 @@ Several projects involve the App Inventor Blocks editor. The main language used 
 
 Knowledge Prerequisites: javascript. The Blocks Editor is written primarily in javascript. Java and GWT are also useful. Familiarity with the Google Blockly sources is also a plus.
 
+### Improve the Blockly workspace multi-select plugin
+ 
+**Brief Explanation:** App Inventor maintains the Blockly [workspace-multiselect plugin](https://github.com/mit-cml/workspace-multiselect) that allows you to drag, select, and manipulate multiple blocks in the workspace. It was a project for [Google Summer of Code 2022]( https://summerofcode.withgoogle.com/programs/2022/projects/9wF06HWE), check out [this talk at Google Blockly Summit 2023](https://www.youtube.com/watch?v=4OFU9D1Y2DI) if you would like to learn more.
+ 
+Enhancements to plugin:
+(**Compulsory**) Use IDragger introduced in Blockly 11 for multi-select dragging (https://github.com/mit-cml/workspace-multiselect/issues/39)
+Test the integration with [other Blockly plugins](https://github.com/google/blockly-samples/tree/master/plugins), apply fixes whenever applicable (something to start with is https://groups.google.com/g/blockly/c/MuL2Ln8SwDU)
+Fix the known transparent SVG issue related to DragSelect and Blockly (https://github.com/mit-cml/workspace-multiselect?tab=readme-ov-file#known-issues, also described in the talk)
+Possible performance improvement (dragging, connecting) if you find anything to improve.
+… Other suggestions welcome
+ 
+**Technical Difficulty:** Medium
+ 
+**Estimated Time Commitment:** 175 (2 tasks) / 350 (all 4 tasks) hours, the IDragger one is compulsory, others are free to combine.
+ 
+**Knowledge Prerequisites:** Javascript
+ 
+**Potential Mentors:** Songlin Jiang (hollowman@opensuse.org), Evan Patton
+
 ### Build old App Inventor functionality into Blockly plugins
 
 **Brief Explanation:** App Inventor uses Google's open source Blockly library but actually predates it. Because of this, we have a lot of our own unique functionality layered on top of Blockly. In recent years, Blockly has moved to a plugin system. This functionality needs to be built as Blockly plug-ins and submitted to the Blockly project.
