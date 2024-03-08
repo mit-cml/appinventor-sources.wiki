@@ -115,11 +115,11 @@ Knowledge Prerequisites: javascript. The Blocks Editor is written primarily in j
 **Brief Explanation:** App Inventor maintains the Blockly [workspace-multiselect plugin](https://github.com/mit-cml/workspace-multiselect) that allows you to drag, select, and manipulate multiple blocks in the workspace. It was a project for [Google Summer of Code 2022]( https://summerofcode.withgoogle.com/programs/2022/projects/9wF06HWE), check out [this talk at Google Blockly Summit 2023](https://www.youtube.com/watch?v=4OFU9D1Y2DI) if you would like to learn more.
  
 Enhancements to plugin:
-(**Compulsory**) Use IDragger introduced in Blockly 11 for multi-select dragging (https://github.com/mit-cml/workspace-multiselect/issues/39)
-Test the integration with [other Blockly plugins](https://github.com/google/blockly-samples/tree/master/plugins), apply fixes whenever applicable (something to start with is https://groups.google.com/g/blockly/c/MuL2Ln8SwDU)
-Fix the known transparent SVG issue related to DragSelect and Blockly (https://github.com/mit-cml/workspace-multiselect?tab=readme-ov-file#known-issues, also described in the talk)
-Possible performance improvement (dragging, connecting) if you find anything to improve.
-… Other suggestions welcome
+ * (**Compulsory**) Use IDragger introduced in Blockly 11 for multi-select dragging (https://github.com/mit-cml/workspace-multiselect/issues/39)
+ * Test the integration with [other Blockly plugins](https://github.com/google/blockly-samples/tree/master/plugins), apply fixes whenever applicable (something to start with is https://groups.google.com/g/blockly/c/MuL2Ln8SwDU)
+ * Fix the known transparent SVG issue related to DragSelect and Blockly (https://github.com/mit-cml/workspace-multiselect?tab=readme-ov-file#known-issues, also described in the talk)
+ * Possible performance improvement (dragging, connecting) if you find anything to improve.
+ * Other suggestions welcome
  
 **Technical Difficulty:** Medium
  
