@@ -52,23 +52,6 @@ All components should inherit from a common superclass, which can be designed wi
 **Potential Mentors:** David Kim, Evan Patton
 
 
-### Property editor for creating transfer-learning ML models
-
-**Brief Explanation:** Our Personal Image Classifer (PIC) and Personal Audio Classifer (PAC) extensions use external websites to build and train models. Those models then have to be exported and imported into App Inventor. It's a cumbersome process. 
-* PIC: https://classifier.appinventor.mit.edu/
-* PAC: https://c1.appinventor.mit.edu/
-
-Build these sites as property editors in core App Inventor.
-
-**Technical Difficulty:** Hard
-
-**Estimated Time Commitment:** 350 hours
-
-**Knowledge Prerequisites:** Java, GWT, Javascript.
-
-**Potential Mentors:** Jeff Schiller
-
-
 ### Trainable ChatBot interface and AI component
 
 **Brief Explanation:** App Inventor has a growing offering of artificial intelligence features and is looking to add more cutting-edge AI learning experiences. We are looking to build a tool to create a trainable and customizable ChatBot that can be imported into an App Inventor app. This would be a similar experience to our Personal Image Classifer (PIC) and Personal Audio Classifer (PAC) extensions wherein there are external websites to build and train models, and these models are then exported and imported into App Inventor.
@@ -84,6 +67,23 @@ Familiarity with RAG implementations and SLMs will be helpful.
 **Knowledge Prerequisites:** Java, GWT, Javascript.
 
 **Potential Mentors:** Natalie Lao
+
+### Property editor for creating transfer-learning ML models
+
+**Brief Explanation:** Our Personal Image Classifer (PIC) and Personal Audio Classifer (PAC) components use external websites to build and train models. Those models then have to be exported and imported into App Inventor. It's a cumbersome process. 
+* PIC: https://classifier.appinventor.mit.edu/
+* PAC: https://c1.appinventor.mit.edu/
+
+Build these sites as property editors in core App Inventor.
+
+**Technical Difficulty:** Hard
+
+**Estimated Time Commitment:** 350 hours
+
+**Knowledge Prerequisites:** Java, GWT, Javascript.
+
+**Potential Mentors:** Jeff Schiller
+
 
 ## Designer Projects
 
