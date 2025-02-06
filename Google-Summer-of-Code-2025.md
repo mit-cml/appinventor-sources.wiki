@@ -102,51 +102,6 @@ Improvements for the Designer view. This part of the system is built mainly with
 **Potential Mentors:** Susan Lane
 
 
-
-## iOS Projects
- ### iOS versions of Android components 
-MIT App Inventor was original written to build projects for Android. We have released an iOS version of the Companion, but there are still components that have not been ported. The current status of iOS component development can be found at [Does App Inventor Run on iOS?](http://doesappinventorrunonios.com/). This components are implemented for Android, and the Java source can be used as reference for the swift implementation. Most components with substantial unimplemented features could make a good project. 
-
-Exclude: Lego Mindstorms
-
-Of particular interest: File component (under Storage), ListView (under User Interface), several sensor components for sensors supported by iOS (Not all sensors can be ported to iOS due to lack of hardware support), Spreadsheet, Chart, BluetoothLE, Micro:bit, AI extensions
-
-Note: The GSoC applicant needs to have access to a Mac computer. We can't provide this. 
-
-  **Technical Difficulty:** Medium or Hard
-
-  **Estimated Time:** 175 or  350 hours
-
-  **Knowledge Prerequisite:** Swift
-
-  **Potential Mentors:** Evan Patton, Susan Lane, David Kim
-
- ### iOS versions of Kodular components
-We are working with [Kodular](https://creator.kodular.io) to implement some of their component in App Inventor. These components will need iOS implementations in addition to Android.
-
-Of particular interest: ???
-
-
-  **Technical Difficulty:** Medium or Hard
-
-  **Estimated Time:** 175 or  350 hours
-
-  **Knowledge Prerequisite:** Swift
-
-  **Potential Mentors:** Diego or Vishwas
-
-**Example Android Sources**
-
-* [gsoc/connectivity-components](https://github.com/Kodular/appinventor-sources/tree/gsoc/connectivity-components): BluetoothAdmin, Download, Network, WiFiAdmin components
-* [sensor-components](https://github.com/Kodular/appinventor-sources/tree/gsoc/sensor-components): FingerPrint component
-* [gsoc/utility-components](https://github.com/Kodular/appinventor-sources/tree/gsoc/utility-components): Encrypt, KeyguardManager, AnimationUtilities components
-* [gsoc/layout-components](https://github.com/Kodular/appinventor-sources/tree/gsoc/layout-components): BottomSheet, **CardView** components
-* [gsoc/navigation-components](https://github.com/Kodular/appinventor-sources/tree/gsoc/navigation-components): BottomNavigation, TabLayout components
-* [gsoc/ui-components](https://github.com/Kodular/appinventor-sources/tree/gsoc/ui-components): Fab, Snackbar, RadioButton components
-* [gsoc/progress-components](https://github.com/Kodular/appinventor-sources/tree/gsoc/progress-components): CircularProgress, LinearProgressbar components
-
-_**This listing is not yet complete**_
-
  ### Better behavior for unimplemented components
 Currently, when an Android-only component is added to a project and loaded into the iOS Companion, the app just crashes. We would like our iOS Companion to be able to detect that it is trying to load an unimplemented component and present the user with useful information about it. We would also like the app to run if it is possible without the unimplemented component.
 
@@ -174,15 +129,19 @@ Currently, when an Android-only component is added to a project and loaded into 
 
 **Potential Mentors:** Evan Patton or Jeff Schiller
 
-### Extensions Library
+## Additional Projects
 
-**Brief Explanation:** We have the ability to add external extensions to App Inventor. We would like to host a library of potential extensions that people might want to add to their projects. This might include extensions that use Bluetooth Low Energy to interface with the Internet of Things. Remote sensors, Arduino’s or other external devices that someone might want to interact with from their phone or tablet.
+### Github workflow hooks
 
-**Knowledge Prerequisite:** Java and JavaScript
+**Brief Explanation:** The appinventor_sources repository behaves differently from the Github workflow expectations. In particular, we have two branches that function as master: master and ucr (Update Companion Release). Changes that must be installed on devices (Android or iOS Companion) need to be released at specific times of the year, so that work is branched from and merged into ucr. Changes that affect the web desiger can be released at any time and are branched into/merged into master. Github does not recognize ucr for the purpose of updating linked issues and other features.
 
-**Technical Difficulty:** Medium
+**Expected Results:** Write Github hooks to match our dual-master workflow.
 
-**Estimated Time:** 140 hours of development with some time for user acceptance testing
+**Knowledge Prerequisites:** Python, Git, Github
 
-**Potential Mentors:** Jeff Schiller or Evan Patton
+**Technical Difficulty**: Medium
+
+**Estimated Time:** 175 hours
+
+**Potential Mentors:** Evan Patton, Jeff Schiller, or Susan Rati Lane
 
