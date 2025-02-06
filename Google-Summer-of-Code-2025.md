@@ -149,7 +149,7 @@ Currently, when an Android-only component is added to a project and loaded into 
 
 ### Github workflow hooks
 
-**Brief Explanation:** The appinventor_sources repository behaves differently from the Github workflow expectations. In particular, we have two branches that function as master: master and ucr (Update Companion Release). Changes that must be installed on devices (Android or iOS Companion) need to be released at specific times of the year, so that work is branched from and merged into ucr. Changes that affect the web desiger can be released at any time and are branched into/merged into master. Github does not recognize ucr for the purpose of updating linked issues and other features.
+**Brief Explanation:** The appinventor_sources repository behaves differently from the Github workflow expectations. In particular, we have two branches that function as master: master and ucr (Upcoming Component Release). Changes that must be installed on devices (Android or iOS Companion) need to be released at specific times of the year, so that work is branched from and merged into ucr. Changes that affect the web desiger can be released at any time and are branched into/merged into master. Github does not recognize ucr for the purpose of updating linked issues and other features.
 
 **Expected Results:** Write Github hooks to match our dual-master workflow.
 
