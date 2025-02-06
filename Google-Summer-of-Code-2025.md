@@ -86,7 +86,7 @@ Build these sites as property editors in core App Inventor.
 
 ## Component Projects
 
-### Update of ListView layout behavior
+### Update of ListView component update
 
 **Brief Explanation:** The ListView component offers a sophisticated set of behavior options. It supports both the addition of simple list elements by comma-delimited string and complex items by an interactive editor in the web designer. It supports several different layouts of list elements that include strings and images. Lists elements can display in a scrolling list style or a "swipe left" single element card style. Several parts of this need to be enhanced or refactored.
 
