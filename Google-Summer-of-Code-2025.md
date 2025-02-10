@@ -135,15 +135,15 @@ Currently, when an Android-only component is added to a project and loaded into 
 
 **Brief Explanation:** Allow users to upload sets of assets to be imported easily into different projects.
 
-**Expected Results:** A working extension that performs a useful task that can be loaded into App Inventor.
+**Expected Results:** An interface that allows for uploading and organizing assets (images and sounds) to be used within App Inventor apps through the Designer.
 
-**Knowledge Prerequisites:** JavaScript and Scheme required, Java knowledge a plus
+**Knowledge Prerequisites:** JavaScript and Java
 
 **Technical Difficulty**: Medium
 
 **Estimated Time:** 175 hours
 
-**Potential Mentors:** Evan Patton or Jeff Schiller
+**Potential Mentors:** Evan Patton, Jose Dominguez or Jeff Schiller
 
 ## Additional Projects
 
