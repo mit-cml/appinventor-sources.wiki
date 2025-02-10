@@ -145,6 +145,20 @@ Currently, when an Android-only component is added to a project and loaded into 
 
 **Potential Mentors:** Evan Patton, Jose Dominguez or Jeff Schiller
 
+### User defined components/extensions
+
+**Brief Explanation:** Add the ability to create user-defined components (or extensions).  By which we mean an App Inventor user could take a set of App Inventor components (and blocks using those components) and wrap them up together in a single reusable unit which exposed a set of properties, methods and events.  In the initial implementation, perhaps, those units could only be used in the project in which they are defined, but ultimately you'd like for them to be exportable/importable, so that they could be used by other users (or that same user in other projects).
+
+**Expected Results:** App Inventor users can create reusable components.
+
+**Knowledge Prerequisites:** App Inventor, Java, GWT, UIBinder
+
+**Technical Difficulty**: Hard
+
+**Estimated Time:** 350 hours
+
+**Potential Mentors:** Mark Friedman
+
 ## Additional Projects
 
 ### Github workflow hooks
