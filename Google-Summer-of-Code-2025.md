@@ -145,6 +145,20 @@ Currently, when an Android-only component is added to a project and loaded into 
 
 **Potential Mentors:** Evan Patton, Jose Dominguez or Jeff Schiller
 
+### Learning Management System (LMS) Integrations
+
+**Brief Explanation:** Integrate App Inventor with one or more LMS systems such as Google Classroom and Canvas.
+
+**Expected Results:** An interface that allows course organisers to assign course work and manage submissions and grading of App Inventor projects through an existing LMS.
+
+**Knowledge Prerequisites:** JavaScript and Java
+
+**Technical Difficulty:** Medium
+
+**Estimated Time:** 175 hours
+
+**Potential Mentors:** Jose Dominguez or Jeff Schiller
+
 ### User defined components/extensions
 
 **Brief Explanation:** Add the ability to create user-defined components (or extensions).  By which we mean an App Inventor user could take a set of App Inventor components (and blocks using those components) and wrap them up together in a single reusable unit which exposed a set of properties, methods and events.  In the initial implementation, perhaps, those units could only be used in the project in which they are defined, but ultimately you'd like for them to be exportable/importable, so that they could be used by other users (or that same user in other projects).
