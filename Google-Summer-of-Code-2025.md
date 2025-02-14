@@ -83,6 +83,20 @@ Build these sites as property editors in core App Inventor.
 
 **Potential Mentors:** Susan Rati Lane
 
+### iOS Implementation of Menu Component
+
+**Brief Explanation:** A previous GSoC project created a set of menu components for Android apps. We were never able to release it because by the time PR review was complete, we were fully supporting iOS, and these components were not implemented in iOS.
+
+**Expected Results:** Implement Menu, Sidebar, and Floating Action components in iOS to match the functionality in this PR: https://github.com/mit-cml/appinventor-sources/pull/2299. It is not up-to-date with master, but it should compile and run in a development environment.
+
+**Knowledge Prerequisites:** swift
+
+**Technical Difficulty**: Hard
+
+**Estimated Time:** 350
+
+**Potential Mentors:** Susan Rati Lane
+
 
 ## Designer Projects
 
