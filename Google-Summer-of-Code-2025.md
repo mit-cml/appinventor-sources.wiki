@@ -35,23 +35,6 @@ This is what you might expect from projects in the list below:
 
 ## Artificial Intelligence Projects
 
-### AI components for Android and iOS
-
-**Brief Explanation:** App Inventor has a growing offering of artificial intelligence and data science features. You can find Anomaly Detection, Regression, and Chatbot components currently in the designer. Others exist as Android-only extensions. Re-implement these as core App Inventor components in both Android (most code will be reusable), and iOS (entirely new).
-
-All components should inherit from a common superclass, which can be designed with the help of the App Inventor team.
-
-* 2025 components TBD
-
-**Technical Difficulty:** Medium
-
-**Estimated Time Commitment:** 175 hours for two components and 350 for all four.
-
-**Knowledge Prerequisites:** Swift, Java.
-
-**Potential Mentors:** David Kim, Evan Patton
-
-
 ### Trainable ChatBot interface and AI component
 
 **Brief Explanation:** App Inventor has a growing offering of artificial intelligence features and is looking to add more cutting-edge AI learning experiences. We are looking to build a tool to create a trainable and customizable ChatBot that can be imported into an App Inventor app. This would be a similar experience to our Personal Image Classifer (PIC) and Personal Audio Classifer (PAC) extensions wherein there are external websites to build and train models, and these models are then exported and imported into App Inventor.
