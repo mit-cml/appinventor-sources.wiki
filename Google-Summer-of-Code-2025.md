@@ -12,7 +12,7 @@ Below is the list of projects we are proposing for the summer; you can choose on
 
 ### How to apply
 
-[Our application form for GSoC 2025 is here](https://docs.google.com/forms/d/e/1FAIpQLScxYQfEYtplIpTI1g_SvFP0tNEolfsLzYaTgUgdks_8KF_7qA). Additional instructions are linked from the application form.
+[Our application form for GSoC 2025 is here](https://docs.google.com/forms/d/1xrY3f727XD7ZWQPeDA9gsJWGRgiQEojDX5jO52aixFA). Additional instructions are linked from the application form.
 
 # Potential Projects
 
