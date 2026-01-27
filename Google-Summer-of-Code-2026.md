@@ -12,7 +12,7 @@ Below is the list of projects we are proposing for the summer; you can choose on
 
 ### How to apply
 
-[Our application form for GSoC 2026 is here](https://docs.google.com/forms/d/1wJ0SzHTMEz0uqVP_JAaLHfaVlSkdr6J0xhu3MMOw8fQ/viewform). Additional instructions are linked from the application form.
+[Our application form for GSoC 2026 is here](https://docs.google.com/forms/d/e/1FAIpQLSf_5Mn3zDPk4EL_sbO5w14DukfYfQLP0srv72jXFoXUw8EfHg/viewform?usp=dialog). Additional instructions are linked from the application form.
 
 # Potential Projects
 
