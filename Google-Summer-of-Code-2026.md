@@ -67,7 +67,7 @@ Familiarity with RAG implementations and SLMs will be helpful.
 
 **Potential Mentors:** Susan Rati Lane
 
-###Internationalization features for applications###
+### Internationalization features for applications
 
 **Brief Explanation:** Currently, the App Inventor designer is available in 21 languages, but the mobile apps built with it cannot be internationalized. We would like to add multiple language support features to App Inventor.
 
