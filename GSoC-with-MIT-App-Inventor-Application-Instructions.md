@@ -8,7 +8,6 @@ Thank you for your interest in working on MIT App Inventor through Google Summer
 * Long-answer questions: put your answers on web pages and enter the URLs on the form.  Make sure that the web pages are publicly readable and that they can be read directly by a browser, not as documents that need to be opened with other applications.  We will not open Word documents, PDF files, etc.   Include your name and email address at the top of each page and the question title before each answer.  You may include multiple answers on a single page, but make it clear which answer corresponds to which question.
 * Application challenges: Two tasks have to be completed as part of your application. You application must address both challenges in order to be  considered:
 * * Challenge 1: creating a non-trivial app
-* * Challenge 2: design challenge
 * Supply the name and email address of someone who can provide a recommendation for you.
 
 Make sure to create your web pages and test that they are working before filling in the URLs and submitting the form. If we can’t read the web pages, we won’t be able to consider your application.
@@ -43,7 +42,10 @@ For this GSoC application you will need to create at least one non-trivial app w
 
 There are two form fields to fill in for this challenge; a URL from which we can download for the AIA file for your chosen app, and a URL from which we can download for the APK file for your chosen app (built with your own local server).  Maybe sure that the files are publicly readable and do not require any login or authorization procedure in order to obtain the files.
 
-### Challenge 2:Design challenge --  Enhancing the Camera operation
+### OBSOLETE Challenge 2:Design challenge --  Enhancing the Camera operation
+
+OBSOLETE AS OF 2026 -- DO NOT ANSWER.
+
 The first challenge asked you to fork and clone the App Inventor sources from github and run your own local server; now it’s time to dive into the sources. You should consult our documentation, especially the developer overview to get started. Other documents about Component development will also be very helpful for this challenge. 
 
 
